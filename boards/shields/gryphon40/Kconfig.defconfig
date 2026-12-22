@@ -1,16 +1,7 @@
 if SHIELD_GRYPHON40_RIGHT
 
 config ZMK_KEYBOARD_NAME
-    default "Gryphon40"
-
-config ZMK_SPLIT_ROLE_CENTRAL
-    default y
+    default "Gryphon40 Right"
 
 endif
 
-if SHIELD_GRYPHON40_LEFT || SHIELD_GRYPHON40_RIGHT
-
-config ZMK_SPLIT
-    default y
-
-endif
